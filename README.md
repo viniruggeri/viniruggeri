@@ -1,7 +1,7 @@
 <h1 align="center">Vinícius Ruggeri</h1>
 
 <p align="center">
-  AI Systems Engineer · ML · GenAI · AI-native Systems<br/>
+  AI Systems Engineer · AI Platforms · ML Systems<br/>
   São Paulo, Brazil · EU Citizen (Italy)
 </p>
 
@@ -15,7 +15,7 @@
 
 I build AI systems.
 
-My work sits at the intersection of AI systems engineering, machine learning, and generative AI: production AI platforms, agentic infrastructure, ML pipelines, evaluation systems, retrieval, orchestration, and AI-native software.
+My work sits at the intersection of AI systems engineering, machine learning, and generative AI: production AI platforms, ML pipelines, evaluation systems, retrieval and orchestration.
 
 I like understanding what happens underneath the abstractions: models, data, infrastructure, systems, and the mathematics that connects them.
 
@@ -23,14 +23,10 @@ I like understanding what happens underneath the abstractions: models, data, inf
 
 ## Current Focus
 
-- AI systems engineering and AI-native systems
-- ML and GenAI systems
-- Agentic AI as infrastructure and system components
-- LLM platforms, orchestration, retrieval, and MCP
-- Evaluation, observability, reliability, and AI infrastructure
-- Foundation models and modern ML
-- JAX and scientific ML
-- Mathematical and statistical foundations of machine learning
+- Production AI platforms and AI systems engineering
+- ML systems: modeling, evaluation, observability
+- Architecture-first design: strategy and system design before frameworks
+- Mathematical foundations of ML, JAX and scientific ML
 
 ---
 
@@ -76,6 +72,12 @@ Explores graph-based reasoning and machine learning using PyTorch Geometric and 
 LLM-based system with RAG, MCP integration, and structured guardrails.
 
 Awarded 3rd Place at Next 2025 for system design and robustness after evaluation by internal and external technical panels.
+
+### Extreme Event Forecasting
+
+LSTM + Attention pipeline forecasting extreme weather-related incidents in São Paulo from INMET weather data and historical records.
+
+1st Place, FIAP Global Solution 2025.
 
 ### Selected ML Experiments
 
